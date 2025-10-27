@@ -1,0 +1,4 @@
+/* minimal reset so nothing conflicts */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body,#root { height: 100%; }
+body { font-family: "Poppins", sans-serif; background: #f7fafc; color: #111827; }

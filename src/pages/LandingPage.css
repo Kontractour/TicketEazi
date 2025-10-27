@@ -1,0 +1,320 @@
+.landing-container {
+  font-family: "Poppins", sans-serif;
+  background-color: #0b0c10;
+  color: #ffffff;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: transparent;
+  position: fixed; /* static to top */
+  width: 100%;
+  top: 0;
+  z-index: 20;
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #66fcf1;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: all 0.4s ease;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #c5c6c7;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #66fcf1;
+}
+
+.login-btn {
+  background-color: #45a29e;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #66fcf1;
+  color: #0b0c10;
+}
+
+/* Hamburger Icon */
+.menu-icon {
+  display: none;
+  font-size: 1.6rem;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 8rem 2rem 6rem; /* lifted for buttons */
+  background: linear-gradient(180deg, #0b0c10 0%, #1f2833 100%);
+  overflow: hidden;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.15rem;
+  color: #c5c6c7;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.cta-btn {
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.cta-btn.primary {
+  background-color: #45a29e;
+  color: #0b0c10;
+}
+
+.cta-btn.secondary {
+  background-color: transparent;
+  border: 2px solid #45a29e;
+  color: #45a29e;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 12px rgba(102, 252, 241, 0.3);
+}
+
+/* Decorative Circle */
+.circle-decor {
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 220px;
+  height: 220px;
+  background: rgba(102, 252, 241, 0.15);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+}
+
+/* About Section */
+.about-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #1f2833;
+  color: #ffffff;
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #c5c6c7;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.about-btn {
+  background-color: #45a29e;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  color: #0b0c10;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+  background-color: #66fcf1;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #0f1c23;
+}
+
+.testimonials-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.testimonial-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.testimonial-card {
+  background-color: #1f2833;
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 300px;
+  color: #c5c6c7;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.testimonial-card span {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #66fcf1;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #0b0c10;
+  border-top: 1px solid #1f2833;
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.icon {
+  font-size: 1.6rem;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.github {
+  color: #ffffff;
+}
+
+.linkedin {
+  color: #0077b5;
+}
+
+.whatsapp {
+  color: #25d366;
+}
+
+.email {
+  color: #ea4335;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  .hero-content p {
+    font-size: 1.05rem;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .cta-btn {
+    width: 180px;
+  }
+  .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #1f2833;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 1rem 2rem;
+    gap: 1rem;
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+  }
+  .nav-links.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  .nav-links a,
+  .login-btn {
+    width: 100%;
+    text-align: left;
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .cta-btn {
+    width: 100%;
+  }
+}
