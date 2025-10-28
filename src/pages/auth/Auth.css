@@ -1,0 +1,108 @@
+/* Full-page auth container */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0b0c10;
+  padding: 1rem; /* small padding to prevent overflow on tiny screens */
+  box-sizing: border-box;
+}
+
+/* Card */
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: #1f2833;
+  padding: 3rem 2rem; /* reduced left/right padding slightly */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(102, 252, 241, 0.25);
+  text-align: center;
+  color: #c5c6c7;
+  box-sizing: border-box; /* ensures inner padding doesn't overflow */
+}
+
+/* Header */
+.auth-card h2 {
+  margin-bottom: 2rem;
+  color: #66fcf1;
+  font-size: 2.2rem;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%; /* full width inside card */
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  border: none;
+  font-size: 1.1rem;
+  background: #0b0c10;
+  color: #c5c6c7;
+  box-sizing: border-box; /* prevents padding from causing overflow */
+}
+
+/* Focus style */
+.auth-card input:focus {
+  outline: 2px solid #66fcf1;
+}
+
+/* Button */
+.auth-card button {
+  width: 100%;
+  padding: 1.2rem;
+  margin-top: 1rem;
+  border-radius: 50px;
+  background: #66fcf1;
+  color: #0b0c10;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.auth-card button:hover {
+  background: transparent;
+  color: #66fcf1;
+  border: 2px solid #66fcf1;
+}
+
+/* Inline error */
+.error {
+  color: #ff6b6b;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+/* Switch link */
+.switch-link {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.switch-link span {
+  color: #66fcf1;
+  text-decoration: underline;
+}
+
+.switch-link span:hover {
+  color: #45a29e;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 2rem 1.5rem;
+  }
+  .auth-card input,
+  .auth-card button {
+    font-size: 1rem;
+  }
+  .auth-card h2 {
+    font-size: 1.8rem;
+  }
+}
